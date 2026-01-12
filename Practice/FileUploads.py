@@ -13,6 +13,7 @@ driver.maximize_window()
 #driver.get("https://demo.automationtesting.in/FileUpload.html")
 driver.get("https://demoqa.com/upload-download")
 time.sleep(5)
+#test
 #driver.find_element(By.ID,"uploadFile").send_keys(r"D:\OLD F(Life)\sws\abc.txt")
 #driver.find_element(By.ID,"input-4").send_keys(r"D:\OLD F(Life)\sws\abc.txt")
 
